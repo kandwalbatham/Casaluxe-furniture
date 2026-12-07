@@ -3,7 +3,7 @@ services:
     name: my-static-site
     runtime: static
     buildCommand: npm run build
-    staticPublishPath: ./dist
+    staticPublishPath: .
     routes:
       # Optional: fallback rewrite for any remaining unmatched paths
       - type: rewrite
