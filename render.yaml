@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: my-static-site
+    runtime: static
+    buildCommand: npm run build
+    staticPublishPath: ./dist
+    routes:
+      # Optional: fallback rewrite for any remaining unmatched paths
+      - type: rewrite
+        source: /*
+        destination: https://apps1-production.up.railway.app/*
